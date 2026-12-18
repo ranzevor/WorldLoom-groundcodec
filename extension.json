@@ -1,0 +1,14 @@
+{
+  "schema": "worldloom.extension/1",
+  "id": "groundcodec",
+  "version": "1.1.0",
+  "title": "地表约束编码与量纲",
+  "requires": [],
+  "runtime": {
+    "provides": {
+      "contract": [
+        "terrain.ground.v1"
+      ]
+    }
+  }
+}
